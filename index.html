@@ -1,14 +1,159 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <title>SteelCraft Billing & GST Manager</title>
-    <script type="module" crossorigin src="/fabrication-billing-updates/assets/index-Bcr6DBAO.js"></script>
-    <link rel="stylesheet" crossorigin href="/fabrication-billing-updates/assets/index-YWbgU_bc.css">
-  </head>
-  <body class="bg-slate-50 text-slate-900 antialiased">
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SteelCraft Fabrication Billing v1.0.16 — Commercial Desktop Download</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --gold: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #172554 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 40px 20px 64px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      color: #fde68a;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(28px, 4vw, 42px); margin: 16px 0 12px; line-height: 1.15; }
+    .lead { font-size: 16px; color: var(--muted); max-width: 720px; margin: 0 0 28px; }
+    .cta-box {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .meta { font-size: 13px; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+    .card {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 15px; color: #ffffff; }
+    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .notice {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; }
+    a { color: #93c5fd; }
+    code { background: rgba(15, 23, 42, 0.9); padding: 2px 6px; border-radius: 6px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">Commercial Windows Desktop Release &bull; v1.0.16</div>
+    <h1>SteelCraft Fabrication Billing &amp; GST Manager</h1>
+    <p class="lead">
+      Offline-first GST billing, estimate-to-invoice conversion, Khata ledger tracking, and A4 PDF printing built for
+      Indian metal, structural steel, shed, grill, and rolling shutter workshops (Windows 7, 8.1, 10 &amp; 11).
+    </p>
+
+    <div class="cta-box">
+      <div>
+        <div style="font-size:17px;font-weight:800;margin-bottom:4px;">Download Windows Installer (v1.0.16)</div>
+        <div class="meta">Supports 64-bit &amp; 32-bit Windows &bull; Auto-updates via <code>dzicardz.com</code></div>
+      </div>
+      <a
+        class="btn-primary"
+        href="https://dzicardz.com/steelcraft-updates/SteelCraft-Fabrication-Billing-Setup-1.0.16.exe"
+      >
+        Download Setup v1.0.16 (.exe)
+      </a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Per-User Isolated Local SQLite</h3>
+        <p>Every account's invoices, clients, Khata payments, and profits live inside its own isolated local database (<code>users/&lt;owner_id&gt;/steelcraft.db</code>) with Windows DPAPI protection for tokens &amp; license state.</p>
+      </div>
+      <div class="card">
+        <h3>Daily Google Drive Backups</h3>
+        <p>One-click Sync to Cloud creates or updates a single dated backup per IST calendar day (<code>steelcraft_backup_DD-MM-YYYY.json</code>) strictly inside your own Google Drive via non-sensitive <code>drive.file</code> scope.</p>
+      </div>
+      <div class="card">
+        <h3>Google Sign-In + 1-Click Trusted PC</h3>
+        <p>Loopback OAuth auto-returns to the desktop window cleanly and remembers verified workshops on your PC for instant 1-click sign-in after initial authentication.</p>
+      </div>
+      <div class="card">
+        <h3>Strict 1-Account = 1-Key Licensing</h3>
+        <p>Every <code>SCFB-XXXX-XXXX-XXXX</code> Ed25519-signed license key is bound strictly to one verified account, mobile number, and PC, with zero unauthorized cross-account access.</p>
+      </div>
+      <div class="card">
+        <h3>Clean Material Rate List &amp; HSN/SAC</h3>
+        <p>38 unique Indian GST HSN/SAC standard items plus manual-only custom entries, strict normalized duplicate blocking, and support for shared real HSN codes.</p>
+      </div>
+      <div class="card">
+        <h3>Offline Stamp Enhancer &amp; Memory OCR</h3>
+        <p>Clean transparent PNG stamp/signature background remover (EXIF stripped, &lt; 500 KB) and 100% in-memory offline PDF/image bill scanning with zero cloud OCR storage.</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>Commercial Licensing &amp; Support</strong><br />
+      Developed by Swagat Paadhariya &bull; Support &amp; Grievance Email:
+      <a href="mailto:work.sp1290@gmail.com">work.sp1290@gmail.com</a> &bull; Phone/WhatsApp: +91 98988 62306
+      <div class="links">
+        <a href="https://dzicardz.com/steelcraft-updates/steelcraft-legal/privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="https://dzicardz.com/steelcraft-updates/steelcraft-legal/terms-of-service.html" target="_blank" rel="noopener noreferrer">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</body>
 </html>

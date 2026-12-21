@@ -3,6 +3,7 @@
 Commercial offline-first Windows desktop ERP built for Indian metal, structural steel, rolling shutter, grill, and shed fabrication workshops (`Windows 7, 8.1, 10 & 11`).
 
 > **Commercial Licensed Desktop Software — Proprietary & Paid Product**  
+> **Interactive Portfolio Demo (Sample Data Only — No Download Required):** **[Launch Locked Portfolio Preview](https://molt5678-create.github.io/fabrication-billing-updates/demo/)**  
 > Windows Installer (`v1.0.16`): **[Download Setup v1.0.16 (.exe)](https://dzicardz.com/steelcraft-updates/SteelCraft-Fabrication-Billing-Setup-1.0.16.exe)**  
 > Product Overview & Download Page: **[https://molt5678-create.github.io/fabrication-billing-updates/](https://molt5678-create.github.io/fabrication-billing-updates/)**
 

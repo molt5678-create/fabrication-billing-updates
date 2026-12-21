@@ -1,36 +1,28 @@
-# SteelCraft — Metal Fabrication GST Billing & Business Suite
+# SteelCraft — Metal Fabrication GST Billing & Business Suite (`v1.0.16`)
 
-> **Commercial Licensed Desktop Software — Proprietary & Paid Product (Source Code & Windows Installer Not Publicly Available). Contact Swagat Paadhariya for business licensing.**
+Commercial offline-first Windows desktop ERP built for Indian metal, structural steel, rolling shutter, grill, and shed fabrication workshops (`Windows 7, 8.1, 10 & 11`).
 
----
-
-> ### 🚀 [Launch Live Interactive Browser UI Demo (Sample Data Only)](https://molt5678-create.github.io/fabrication-billing-updates/)
-> Test the full user interface directly in Chrome, Edge, or Safari with pre-loaded sample workshop records (**100% browser sandboxed — zero backend/cloud database writes**).
-
----
-
-## Product & UI/UX Case Study Overview
-
-**SteelCraft** is a commercial offline-first desktop ERP engineered for Indian metal, steel, GI rolling shutter, and structural shed fabrication workshops. The product emphasizes clarity, speed, and reliability for non-technical shop owners and floor staff operating in low-connectivity environments.
-
-### Key UX & Design Highlights
-
-1. **Zero-Training Workshop Workflows**
-   - Clean dashboard quick actions, sticky sidebar navigation, large touch-friendly controls, and instant confirmation dialogs before destructive actions.
-   - Seamless document progression: create a technical **Estimate**, then convert in 1 click into a **GST Tax Invoice**, **Delivery Challan**, or **Client Proposal**.
-
-2. **Indian GST Rule-46 Precision & Smart HSN/SAC Picker**
-   - Automatic intra-state (`CGST + SGST`) vs. inter-state (`IGST`) tax calculation, Indian Rupee word conversion, and overpayment guards across Customer Khata & Supplier Purchase ledgers.
-   - Built-in **38-item unique Indian GST standard steel & labour SAC catalog** with code-first dropdown autocomplete and automatic Turnover HSN compliance (`4-Digit` vs. `6-Digit`).
-
-3. **Architectural A4 Print Engine & Multi-Theme Visual Identity**
-   - Single-page A4 print/PDF architecture featuring **9 selectable visual themes & custom brand accent palettes** (led by *Shree Laxmi Classic*), tabular numeric currency alignment, Devanagari header invocation support, technical blueprint notes, and dynamic **UPI Payment QR codes**.
-   - Integrated Party Khata ledger, GST Purchase/Expense tracking, Profit & Loss, GSTR-1, GSTR-2, and HSN summary CSV exports.
-
-4. **Desktop Security & Performance Engineering**
-   - Commercial Windows desktop builds (`x64` & `ia32` covering Windows 7–11) pair SQLite storage encrypted with **Windows DPAPI + AES-256-GCM** with private multi-tenant cloud backup and dedicated Hostinger HTTPS OTA updates.
-   - Smooth performance presets for legacy integrated-GPU workshop laptops.
+> **Commercial Licensed Desktop Software — Proprietary & Paid Product**  
+> Windows Installer (`v1.0.16`): **[Download Setup v1.0.16 (.exe)](https://dzicardz.com/steelcraft-updates/SteelCraft-Fabrication-Billing-Setup-1.0.16.exe)**  
+> Product Overview & Download Page: **[https://molt5678-create.github.io/fabrication-billing-updates/](https://molt5678-create.github.io/fabrication-billing-updates/)**
 
 ---
 
-*Built with React, TypeScript, Tailwind CSS, SQLite WebAssembly, and Electron. For business licensing inquiries, contact **Swagat Paadhariya**.*
+## Key Features (`v1.0.16`)
+
+- **Per-User Isolated Local SQLite:** Every account's invoices, estimates, delivery challans, client contacts, Khata ledgers, material rates, purchases, expenses, and private profits are stored in its own local SQLite database (`AppData\FabricationBilling\users\<owner_id>\steelcraft.db`) with **Windows DPAPI** protection for sensitive tokens & license state.
+- **Daily Google Drive Cloud Backups:** Explicit **Sync to Cloud** uploads or updates one dated backup file per IST day (`steelcraft_backup_DD-MM-YYYY.json`) directly in the user's own Google Drive using the non-sensitive per-file `drive.file` scope.
+- **Google Sign-In + 1-Click Trusted PC:** Loopback OAuth restores and focuses the desktop window automatically upon sign-in and remembers verified devices for 1-click sign-in.
+- **Strict 1-Account = 1-Key = 1-Row Licensing:** Authenticated session-derived Hostinger MySQL licensing (`Ed25519` signed offline keys) strictly binds each `SCFB-XXXX-XXXX-XXXX` key to one account, mobile number, and PC.
+- **Indian GST Rule-46 & Clean Material Rate List:** Automated `CGST + SGST` vs `IGST` calculation, **38 unique Indian GST HSN/SAC standard codes** (plus manual-only custom entries and strict duplicate blocking across shared real HSN codes), and `4-Digit` / `6-Digit` turnover HSN modes.
+- **Architectural A4 Print Engine & WhatsApp PDF Sharing:** `Shree Laxmi Classic` + multiple A4 PDF templates with UPI QR codes, Devanagari invocation support, and instant clipboard PDF copy for WhatsApp desktop sharing.
+- **Offline Stamp & Signature Enhancer + Memory-Only OCR:** Built-in HTML5 Canvas background remover & ink enhancer (clean `< 500 KB` transparent PNG, EXIF stripped) plus 100% in-memory offline PDF/image bill scanning with zero cloud OCR storage.
+
+---
+
+## Distribution, Auto-Updates & Policies
+
+- **Official Windows Installer & OTA Updates:** Hosted on private Hostinger HTTPS storage (`https://dzicardz.com/steelcraft-updates/`) via `electron-updater`.
+- **Support & Grievance Contact:** `work.sp1290@gmail.com` • Phone / WhatsApp: `+91 98988 62306`
+- **Privacy Policy:** https://dzicardz.com/steelcraft-updates/steelcraft-legal/privacy-policy.html
+- **Terms of Service:** https://dzicardz.com/steelcraft-updates/steelcraft-legal/terms-of-service.html

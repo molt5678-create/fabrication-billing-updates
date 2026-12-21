@@ -68,6 +68,22 @@
       box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
     }
     .btn-primary:hover { background: var(--accent-hover); }
+    .btn-demo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      background: #f59e0b;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.28);
+    }
+    .btn-demo:hover { background: #fbbf24; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .meta { font-size: 13px; color: var(--muted); }
     .grid {
       display: grid;
@@ -107,15 +123,23 @@
 
     <div class="cta-box">
       <div>
-        <div style="font-size:17px;font-weight:800;margin-bottom:4px;">Download Windows Installer (v1.0.16)</div>
-        <div class="meta">Supports 64-bit &amp; 32-bit Windows &bull; Auto-updates via <code>dzicardz.com</code></div>
+        <div style="font-size:17px;font-weight:800;margin-bottom:4px;">Try Online Preview or Download Windows Installer (v1.0.16)</div>
+        <div class="meta">Browser portfolio demo uses read-only sample data (no download) &bull; Desktop supports 64-bit &amp; 32-bit Windows</div>
       </div>
-      <a
-        class="btn-primary"
-        href="https://dzicardz.com/steelcraft-updates/SteelCraft-Fabrication-Billing-Setup-1.0.16.exe"
-      >
-        Download Setup v1.0.16 (.exe)
-      </a>
+      <div class="cta-actions">
+        <a
+          class="btn-demo"
+          href="./demo/"
+        >
+          Try Interactive Portfolio Demo
+        </a>
+        <a
+          class="btn-primary"
+          href="https://dzicardz.com/steelcraft-updates/SteelCraft-Fabrication-Billing-Setup-1.0.16.exe"
+        >
+          Download Setup v1.0.16 (.exe)
+        </a>
+      </div>
     </div>
 
     <div class="grid">

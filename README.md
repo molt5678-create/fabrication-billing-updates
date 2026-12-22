@@ -4,8 +4,7 @@ Commercial offline-first Windows desktop ERP built for Indian metal, structural 
 
 > **Commercial Licensed Desktop Software — Proprietary & Paid Product**  
 > **Interactive Portfolio Demo (Sample Data Only — No Download Required):** **[Launch Locked Portfolio Preview](https://molt5678-create.github.io/fabrication-billing-updates/demo/)**  
-> Windows Installer (`v1.0.16`): **[Download Setup v1.0.16 (.exe)](https://dzicardz.com/steelcraft-updates/SteelCraft-Fabrication-Billing-Setup-1.0.16.exe)**  
-> Product Overview & Download Page: **[https://molt5678-create.github.io/fabrication-billing-updates/](https://molt5678-create.github.io/fabrication-billing-updates/)**
+> Product Overview: **[https://molt5678-create.github.io/fabrication-billing-updates/](https://molt5678-create.github.io/fabrication-billing-updates/)**
 
 ---
 
@@ -21,9 +20,9 @@ Commercial offline-first Windows desktop ERP built for Indian metal, structural 
 
 ---
 
-## Distribution, Auto-Updates & Policies
+## Distribution, Licensing & Policies
 
-- **Official Windows Installer & OTA Updates:** Hosted on private Hostinger HTTPS storage (`https://dzicardz.com/steelcraft-updates/`) via `electron-updater`.
+- **Licensed Desktop Distribution:** Windows desktop installer is provided directly to verified workshops upon activation (automatic updates via `electron-updater`).
 - **Support & Grievance Contact:** `work.sp1290@gmail.com` • Phone / WhatsApp: `+91 98988 62306`
 - **Privacy Policy:** https://dzicardz.com/steelcraft-updates/steelcraft-legal/privacy-policy.html
 - **Terms of Service:** https://dzicardz.com/steelcraft-updates/steelcraft-legal/terms-of-service.html
